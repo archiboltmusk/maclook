@@ -1,0 +1,11 @@
+{
+  "/Users/anupam/maclook/Sources/MacLook/Catalog/CatalogManager.swift" : {
+    "abi-baseline-json" : "/Users/anupam/maclook/.build/out/Intermediates.noindex/MacLook.build/Release/MacLook-p.build/Objects-normal/arm64/MacLook.abi.json",
+    "const-values" : "/Users/anupam/maclook/.build/out/Intermediates.noindex/MacLook.build/Release/MacLook-p.build/Objects-normal/arm64/MacLook-primary.swiftconstvalues",
+    "dependencies" : "/Users/anupam/maclook/.build/out/Intermediates.noindex/MacLook.build/Release/MacLook-p.build/Objects-normal/arm64/MacLook-primary.d",
+    "diagnostics" : "/Users/anupam/maclook/.build/out/Intermediates.noindex/MacLook.build/Release/MacLook-p.build/Objects-normal/arm64/MacLook-primary.dia",
+    "swiftdoc" : "/Users/anupam/maclook/.build/out/Intermediates.noindex/MacLook.build/Release/MacLook-p.build/Objects-normal/arm64/MacLook.swiftdoc",
+    "swiftmodule" : "/Users/anupam/maclook/.build/out/Intermediates.noindex/MacLook.build/Release/MacLook-p.build/Objects-normal/arm64/MacLook.swiftmodule",
+    "swiftsourceinfo" : "/Users/anupam/maclook/.build/out/Intermediates.noindex/MacLook.build/Release/MacLook-p.build/Objects-normal/arm64/MacLook.swiftsourceinfo"
+  }
+}
